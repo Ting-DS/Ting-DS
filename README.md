@@ -13,6 +13,12 @@
 
 *Placeholder — concise academic introduction: current role, interdisciplinary training, and research goals.*
 
+## Education
+
+- MAS in Computer Science (Artificial Intelligence Track), University of Pennsylvania, 2027 (Expected)
+- MS in Biostatistics, New York University, 2023
+- BS in Pharmaceutical Sciences, China Pharmaceutical University, 2021
+
 ## Research Interests
 
 | Statistical Methodology | Biomedical AI |
