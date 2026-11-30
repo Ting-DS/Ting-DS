@@ -15,7 +15,7 @@
 
 ## Education
 
-- MS in Computer Science - AI Track, University of Pennsylvania, 2027 (Expected)
+- MS in Computer Science, University of Pennsylvania, 2027 (Expected)
 - MS in Biostatistics, New York University, 2023
 - BS in Pharmaceutical Sciences, China Pharmaceutical University, 2021
 
