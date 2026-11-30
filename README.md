@@ -18,9 +18,9 @@ I'm a computational statistician at Penn Medicine with an interdisciplinary back
 
 ## Career
 
-- Computational Statistician, Penn Medicine | 2026–Present
-- Senior Statistical Analyst, Penn Medicine | 2025-2026
-- Research Analyst, Arbor Research Collaborative for Health | 2023–2025
+- Computational Statistician, Penn Medicine, 2026–Present
+- Senior Statistical Analyst, Penn Medicine, 2025-2026
+- Research Analyst, Arbor Research Collaborative for Health, 2023–2025
 
 ## Education
 
