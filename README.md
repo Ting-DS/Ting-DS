@@ -15,9 +15,9 @@
 
 ## Education
 
-- MS in Computer Science, University of Pennsylvania, 2027 (Expected)
-- MS in Biostatistics, New York University, 2023
-- BS in Pharmaceutical Sciences, China Pharmaceutical University, 2021
+- M.S. in Computer Science, University of Pennsylvania, 2027 (Expected)
+- M.S. in Biostatistics, New York University, 2023
+- B.S. in Pharmaceutical Sciences, China Pharmaceutical University, 2021
 
 ## Research Interests
 
