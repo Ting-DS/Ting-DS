@@ -1,7 +1,7 @@
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Ting Lu — Computational Statistician" width="100%">
+  <img src="assets/banner-light.svg" alt="Ting Lu — Computational Statistician - Penn Medicine" width="100%">
 </picture>
 
 <a href="https://www.linkedin.com/in/ting-lu-9949b0233/">LinkedIn</a> ·
