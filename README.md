@@ -4,9 +4,7 @@
   <img src="assets/banner-light.svg" alt="Ting Lu — Computational Statistician" width="100%">
 </picture>
 
-[CV — forthcoming](#about-me) · [LinkedIn](https://www.linkedin.com/in/ting-lu-9949b0233/) · [Medium](https://medium.com/@LobsterTing) · [Email](mailto:luting347@gmail.com)
-
-[About](#about-me) · [Research](#research-interests) · [Journey](#academic--research-journey) · [Publications](#selected-research--publications) · [Projects](#selected-github-projects) · [Tools](#technical-stack)
+[LinkedIn](https://www.linkedin.com/in/ting-lu-9949b0233/) · [Email](mailto:luting347@gmail.com) · [Blog](https://medium.com/@LobsterTing) · [Publications](#selected-research--publications) · [Projects](#selected-github-projects)
 </div>
 
 ## About Me
