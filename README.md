@@ -3,8 +3,13 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <img src="assets/banner-light.svg" alt="Ting Lu — Computational Statistician" width="100%">
 </picture>
-</div>
-[LinkedIn](https://www.linkedin.com/in/ting-lu-9949b0233/) · [Email](mailto:tl26@engineering.upenn.edu) · [Blog](https://medium.com/@LobsterTing) · [Publications](#selected-research--publications) · [Projects](#selected-github-projects)
+
+<a href="https://www.linkedin.com/in/ting-lu-9949b0233/">LinkedIn</a> ·
+<a href="mailto:tl26@engineering.upenn.edu">Email</a> ·
+<a href="https://medium.com/@LobsterTing">Blog</a> ·
+<a href="#selected-research--publications">Publications</a> ·
+<a href="#selected-github-projects">Projects</a>
+
 </div>
 
 ## About Me
