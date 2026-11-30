@@ -13,6 +13,12 @@
 
 *Placeholder — concise academic introduction: current role, interdisciplinary training, and research goals.*
 
+## Career
+
+- Computational Statistician, Penn Medicine | 2026–Present
+- Senior Statistical Analyst, Penn Medicine | 2025-2026
+- Research Analyst, Arbor Research Collaborative for Health | 2023–2025
+
 ## Education
 
 - M.S. in Computer Science, University of Pennsylvania, 2027 (Expected)
