@@ -28,13 +28,7 @@ I'm a computational statistician at Penn Medicine with an interdisciplinary back
 - M.S. in Biostatistics, New York University, 2023
 - B.S. in Pharmaceutical Sciences, China Pharmaceutical University, 2021
 
-## Research Interests
-
-| Statistical Methodology | Biomedical AI |
-| :--- | :--- |
-| Causal inference · Longitudinal data | Predictive modeling · Multimodal learning |
-
-## Academic & Research Journey
+## Academic Journey
 
 *A year-by-year record of academic, research, and professional milestones.*
 
