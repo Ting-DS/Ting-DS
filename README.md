@@ -3,6 +3,7 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <img src="assets/banner-light.svg" alt="Ting Lu — Computational Statistician" width="100%">
 </picture>
+</div>
 [LinkedIn](https://www.linkedin.com/in/ting-lu-9949b0233/) · [Email](mailto:tl26@engineering.upenn.edu) · [Blog](https://medium.com/@LobsterTing) · [Publications](#selected-research--publications) · [Projects](#selected-github-projects)
 </div>
 
