@@ -8,5 +8,11 @@
     <text x="50" y="195" font-size="16" fill="#A1BDD6">Biostatistics · Clinical Data Science · Biomedical AI · causal ML</text>
   </g>
 
-  <image href="perelman-logo.png" x="520" y="52" width="380" height="150" preserveAspectRatio="xMidYMid meet"/>
+  <image
+  href="https://raw.githubusercontent.com/Ting-DS/Ting-DS/main/assets/perelman-logo.png"
+  x="555"
+  y="52"
+  width="315"
+  height="150"
+  preserveAspectRatio="xMidYMid meet"/>
 </svg>
