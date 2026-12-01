@@ -23,7 +23,7 @@ I'm a computational statistician at Penn Medicine with an interdisciplinary back
 <table>
 <tr>
 <td width="100" align="center" valign="top"><img src="assets/year-2026.svg" width="90" alt="2026"></td>
-<td width="235" valign="top"><img src="assets/2026-tts-sydney.jpg" width="220" alt="TTS 2026 · Sydney"><br><sub>TTS 2026 · Sydney</sub></td>
+<td width="235" valign="top"><img src="assets/2026-tts-sydney.jpg" width="220" alt="TTS 2026 · Sydney"><br><sub>TTS 2026 · Sydney · <a href="https://youtu.be/yn7acgoAacs">Watch Presentation</a></sub></td>
 <td valign="top"><sub>RESEARCH · EDUCATION · CAREER</sub><br><strong>Annual highlights — 2026</strong><ul><li>Major academic or professional milestone</li><li>Research, publication, or project achievement</li><li>Additional milestone — TBD</li></ul></td>
 </tr>
 <tr>
