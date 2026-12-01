@@ -14,13 +14,7 @@
 
 ## About Me
 
-I'm a computational statistician at Penn Medicine with an interdisciplinary background in biomedical science, statistics, and computer science, as well as 3+ years of full-time research experience in academic and industry-sponsored real-world evidence (RWE) study. My research focuses on leveraging large-scale claims, registry, EHR, multi-omics and environmental data to improve the reliability of inference and prediction on disease progression, treatment effects, and clinical outcomes particularly in nephrology and organ transplantation. My research interests lie in innovative methodology development at the intersection of causal inference, machine learning, and truthworthy biomedical AI. 
-
-## Career
-
-- Computational Statistician, Penn Medicine, 2026–Present
-- Senior Statistical Analyst, Penn Medicine, 2025-2026
-- Research Analyst, Arbor Research Collaborative for Health, 2023–2025
+I'm a computational statistician at Penn Medicine with an interdisciplinary background in biomedical science, statistics, and computer science, as well as 3+ years of full-time research experience in academic and industry-sponsored real-world evidence (RWE) study. Prior to joining Penn Medicine, I worked as a Biostatistical Research Analyst at Arbor Research Collaborative for Health from 2023 to 2025. My research focuses on leveraging large-scale claims, registry, EHR, multi-omics and environmental data to improve the reliability of inference and prediction on disease progression, treatment effects, and clinical outcomes particularly in nephrology and organ transplantation. My research interests lie in innovative methodology development at the intersection of causal inference, machine learning, and truthworthy biomedical AI. 
 
 ## Education
 
