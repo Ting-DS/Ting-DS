@@ -1,15 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 254" role="img" aria-labelledby="title">
   <title id="title">Ting Lu — Computational Statistician — Biostatistics and Biomedical AI</title>
   <rect width="960" height="254" rx="16" fill="#122A41"/>
+
   <g font-family="Arial, Helvetica, sans-serif">
     <text x="48" y="98" font-size="48" font-weight="700" fill="#FFFFFF">Ting Lu</text>
     <text x="50" y="150" font-size="22" font-weight="500" fill="#C4D8EB">Computational Statistician · Penn Medicine</text>
-    <text x="50" y="195" font-size="16" fill="#A1BDD6">Biostatistics · Clinical Data Science · Biomedical AI  · causal ML</text>
+    <text x="50" y="195" font-size="16" fill="#A1BDD6">Biostatistics · Clinical Data Science · Biomedical AI · causal ML</text>
   </g>
-  <g stroke="#7195B5" stroke-width="3" stroke-linecap="round" opacity=".78" fill="none">
-    <path d="M640 45 L792 105 L660 191 L882 212 L909 33 L792 105 L882 212 M640 45 L660 191"/>
-  </g>
-  <g fill="#A0C5E3">
-    <circle cx="640" cy="45" r="10.5"/><circle cx="792" cy="105" r="10.5"/><circle cx="660" cy="191" r="10.5"/><circle cx="882" cy="212" r="10.5"/><circle cx="909" cy="33" r="10.5"/>
-  </g>
+
+  <image href="perelman-logo.png" x="520" y="52" width="380" height="150" preserveAspectRatio="xMidYMid meet"/>
 </svg>
