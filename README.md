@@ -24,42 +24,42 @@ I'm a computational statistician at Penn Medicine with an interdisciplinary back
 <tr>
 <td width="100" align="center" valign="top"><img src="assets/year-2026.svg" width="90" alt="2026"></td>
 <td width="235" valign="top"><img src="assets/2026-tts-sydney.jpg" width="220" alt="TTS 2026 · Sydney"><br><sub>TTS 2026 · Sydney · <a href="https://youtu.be/yn7acgoAacs">Watch Presentation</a></sub></td>
-<td width="450" valign="top"><sub>RESEARCH · EDUCATION · CAREER</sub><br><strong>Annual highlights — 2026</strong><ul><li>Major academic or professional milestone</li><li>Research, publication, or project achievement</li><li>Additional milestone — TBD</li></ul></td>
+<td width="500" valign="top"><sub>RESEARCH · EDUCATION · CAREER</sub><br><strong>Annual highlights — 2026</strong><ul><li>Major academic or professional milestone</li><li>Research, publication, or project achievement</li><li>Additional milestone — TBD</li></ul></td>
 </tr>
 <tr>
 <td width="100" align="center" valign="top"><img src="assets/year-2025.svg" width="90" alt="2025"></td>
 <td width="235" valign="top"><img src="assets/photo-placeholder.svg" width="220" alt="Representative photo — TBD"><br><sub>Representative photo — TBD</sub></td>
-<td width="450" valign="top"><sub>RESEARCH · EDUCATION · CAREER</sub><br><strong>Annual highlights — 2025</strong><ul><li>Major academic or professional milestone</li><li>Research, publication, or project achievement</li><li>Additional milestone — TBD</li></ul></td>
+<td width="500" valign="top"><sub>RESEARCH · EDUCATION · CAREER</sub><br><strong>Annual highlights — 2025</strong><ul><li>Major academic or professional milestone</li><li>Research, publication, or project achievement</li><li>Additional milestone — TBD</li></ul></td>
 </tr>
 <tr>
 <td width="100" align="center" valign="top"><img src="assets/year-2024.svg" width="90" alt="2024"></td>
 <td width="235" valign="top"><img src="assets/photo-placeholder.svg" width="220" alt="Representative photo — TBD"><br><sub>Representative photo — TBD</sub></td>
-<td width="450" valign="top"><sub>RESEARCH · EDUCATION · CAREER</sub><br><strong>Annual highlights — 2024</strong><ul><li>Major academic or professional milestone</li><li>Research, publication, or project achievement</li><li>Additional milestone — TBD</li></ul></td>
+<td width="500" valign="top"><sub>RESEARCH · EDUCATION · CAREER</sub><br><strong>Annual highlights — 2024</strong><ul><li>Major academic or professional milestone</li><li>Research, publication, or project achievement</li><li>Additional milestone — TBD</li></ul></td>
 </tr>
 <tr>
 <td width="100" align="center" valign="top"><img src="assets/year-2023.svg" width="90" alt="2023"></td>
 <td width="235" valign="top"><img src="assets/photo-placeholder.svg" width="220" alt="Representative photo — TBD"><br><sub>Representative photo — TBD</sub></td>
-<td width="450" valign="top"><sub>RESEARCH · EDUCATION · CAREER</sub><br><strong>Annual highlights — 2023</strong><ul><li>Major academic or professional milestone</li><li>Research, publication, or project achievement</li><li>Additional milestone — TBD</li></ul></td>
+<td width="500" valign="top"><sub>RESEARCH · EDUCATION · CAREER</sub><br><strong>Annual highlights — 2023</strong><ul><li>Major academic or professional milestone</li><li>Research, publication, or project achievement</li><li>Additional milestone — TBD</li></ul></td>
 </tr>
 <tr>
 <td width="100" align="center" valign="top"><img src="assets/year-2022.svg" width="90" alt="2022"></td>
 <td width="235" valign="top"><img src="assets/photo-placeholder.svg" width="220" alt="Representative photo — TBD"><br><sub>Representative photo — TBD</sub></td>
-<td width="450" valign="top"><sub>RESEARCH · EDUCATION · CAREER</sub><br><strong>Annual highlights — 2022</strong><ul><li>Major academic or professional milestone</li><li>Research, publication, or project achievement</li><li>Additional milestone — TBD</li></ul></td>
+<td width="500" valign="top"><sub>RESEARCH · EDUCATION · CAREER</sub><br><strong>Annual highlights — 2022</strong><ul><li>Major academic or professional milestone</li><li>Research, publication, or project achievement</li><li>Additional milestone — TBD</li></ul></td>
 </tr>
 <tr>
 <td width="100" align="center" valign="top"><img src="assets/year-2021.svg" width="90" alt="2021"></td>
 <td width="235" valign="top"><img src="assets/photo-placeholder.svg" width="220" alt="Representative photo — TBD"><br><sub>Representative photo — TBD</sub></td>
-<td width="450" valign="top"><sub>RESEARCH · EDUCATION · CAREER</sub><br><strong>Annual highlights — 2021</strong><ul><li>Major academic or professional milestone</li><li>Research, publication, or project achievement</li><li>Additional milestone — TBD</li></ul></td>
+<td width="500" valign="top"><sub>RESEARCH · EDUCATION · CAREER</sub><br><strong>Annual highlights — 2021</strong><ul><li>Major academic or professional milestone</li><li>Research, publication, or project achievement</li><li>Additional milestone — TBD</li></ul></td>
 </tr>
 <tr>
 <td width="100" align="center" valign="top"><img src="assets/year-2020.svg" width="90" alt="2020"></td>
 <td width="235" valign="top"><img src="assets/photo-placeholder.svg" width="220" alt="Representative photo — TBD"><br><sub>Representative photo — TBD</sub></td>
-<td width="450" valign="top"><sub>RESEARCH · EDUCATION · CAREER</sub><br><strong>Annual highlights — 2020</strong><ul><li>Major academic or professional milestone</li><li>Research, publication, or project achievement</li><li>Additional milestone — TBD</li></ul></td>
+<td width="500" valign="top"><sub>RESEARCH · EDUCATION · CAREER</sub><br><strong>Annual highlights — 2020</strong><ul><li>Major academic or professional milestone</li><li>Research, publication, or project achievement</li><li>Additional milestone — TBD</li></ul></td>
 </tr>
 <tr>
 <td width="100" align="center" valign="top"><img src="assets/year-2019.svg" width="90" alt="2019"></td>
 <td width="235" valign="top"><img src="assets/photo-placeholder.svg" width="220" alt="Representative photo — TBD"><br><sub>Representative photo — TBD</sub></td>
-<td width="450" valign="top"><sub>RESEARCH · EDUCATION · CAREER</sub><br><strong>Annual highlights — 2019</strong><ul><li>Major academic or professional milestone</li><li>Research, publication, or project achievement</li><li>Additional milestone — TBD</li></ul></td>
+<td width="500" valign="top"><sub>RESEARCH · EDUCATION · CAREER</sub><br><strong>Annual highlights — 2019</strong><ul><li>Major academic or professional milestone</li><li>Research, publication, or project achievement</li><li>Additional milestone — TBD</li></ul></td>
 </tr>
 </table>
 
@@ -75,7 +75,7 @@ I'm a computational statistician at Penn Medicine with an interdisciplinary back
 
 <table>
 <tr><td width="50%" valign="top"><strong>Statistics &amp; Causal Inference</strong><br><sub>Selected repositories — TBD</sub></td><td width="50%" valign="top"><strong>AI &amp; Machine Learning</strong><br><sub>Selected repositories — TBD</sub></td></tr>
-<tr><td width="450" valign="top"><strong>Biomedical Data Science</strong><br><sub>Selected repositories — TBD</sub></td><td width="450" valign="top"><strong>Data Engineering</strong><br><sub>Selected repositories — TBD</sub></td></tr>
+<tr><td width="500" valign="top"><strong>Biomedical Data Science</strong><br><sub>Selected repositories — TBD</sub></td><td width="500" valign="top"><strong>Data Engineering</strong><br><sub>Selected repositories — TBD</sub></td></tr>
 </table>
 
 ## Technical Stack
