@@ -59,8 +59,7 @@ Sydney, Australia · First-author Oral Presentation · <a href="https://youtu.be
 Phoenix, AZ · First-author Poster Presentation
 <ul>
 <li>Extreme heat exposure and all-cause graft failure among kidney transplant recipients</li>
-<li>Negative binomial mixed-effects regression, survival analysis, piecewise exposure–
-response functions, Mundlak decomposition</li>
+<li>Negative binomial mixed-effects regression, survival analysis, piecewise exposure–response functions, Mundlak decomposition</li>
 <li>USRDS, longitudinal spatiotemporal environmental data</li>
 </ul>
 </td>
