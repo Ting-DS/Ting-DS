@@ -124,7 +124,15 @@ New York, NY · Organizer
 <tr>
 <td width="100" align="center" valign="top"><img src="assets/year-2023-10.svg" width="90"></td>
 <td width="235" valign="top"><img src="assets/2023-10-dopps.jpg" width="220"></td>
-<td width="500" valign="top"><strong>DOPPS Annual Meeting</strong></td>
+<td width="500" valign="top">
+<strong>Dialysis Outcomes and Practice Patterns Study (DOPPS) Annual Meeting</strong><br>
+Philadelphia, PA · Organizer
+<ul>
+<li>Research Analyst at the Scientific Data Coordinating Center (DCC) and RWE team</li>
+<li>One of the world's largest and longest-running international prospective cohort studies in nephrology</li>
+<li>Medication safety and effectiveness, dialysis care, and clinical outcomes in chronic kidney disease.</li>
+</ul>
+</td>
 </tr>
 
 <tr>
