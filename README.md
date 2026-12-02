@@ -157,10 +157,6 @@ UNC Chapel Hill · Eshelman School of Pharmacy · Research Exchange
 <tr><td width="500" valign="top"><strong>Biomedical Data Science</strong><br><sub>Selected repositories — TBD</sub></td><td width="500" valign="top"><strong>Data Engineering</strong><br><sub>Selected repositories — TBD</sub></td></tr>
 </table>
 
-## Technical Stack
-
-![R](https://img.shields.io/badge/R-386DA8?style=flat-square) ![Python](https://img.shields.io/badge/Python-386DA8?style=flat-square) ![SAS](https://img.shields.io/badge/SAS-386DA8?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-386DA8?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-386DA8?style=flat-square) ![HPC](https://img.shields.io/badge/HPC-386DA8?style=flat-square)
-
 ## Programming Stack
 
 ![R](https://img.shields.io/badge/R-386DA8?style=flat-square)
