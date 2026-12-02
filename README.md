@@ -26,7 +26,15 @@ I'm a computational statistician at Penn Medicine with an interdisciplinary back
 <tr>
 <td width="100" align="center" valign="top"><img src="assets/year-2026-10.svg" width="90"></td>
 <td width="235" valign="top"><img src="assets/2026-10-asn.jpg" width="220"></td>
-<td width="500" valign="top"><strong>ASN Kidney Week</strong><br>Poster Presentation</td>
+<td width="500" valign="top">
+<strong>American Society of Nephrology (ASN) Kidney Week</strong><br>
+<em>Denver, CO · First-author Poster Presentation</em>
+<ul>
+<li>Short-term heat exposure and acute mortality in incident hemodialysis patients</li>
+<li>Time-stratified case-crossover design, distributed lag nonlinear models</li>
+<li>USRDS, Medicare claims, spatiotemporal environmental data</li>
+</ul>
+</td>
 </tr>
 
 <tr>
