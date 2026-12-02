@@ -6,7 +6,6 @@
 
 <a href="https://www.linkedin.com/in/ting-lu-9949b0233/">LinkedIn</a> ·
 <a href="mailto:tl26@engineering.upenn.edu">Email</a> ·
-<a href="https://medium.com/@LobsterTing">Blogs</a> ·
 <a href="https://www.linkedin.com/in/ting-lu-9949b0233/details/publications/">Publications</a> ·
 <a href="#selected-projects--blogs">Projects &amp; Blogs</a>
 
