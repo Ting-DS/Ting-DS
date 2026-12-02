@@ -161,6 +161,17 @@ UNC Chapel Hill · Eshelman School of Pharmacy · Research Exchange
 
 ![R](https://img.shields.io/badge/R-386DA8?style=flat-square) ![Python](https://img.shields.io/badge/Python-386DA8?style=flat-square) ![SAS](https://img.shields.io/badge/SAS-386DA8?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-386DA8?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-386DA8?style=flat-square) ![HPC](https://img.shields.io/badge/HPC-386DA8?style=flat-square)
 
-## Technical Blog
+## Programming Stack
 
-*Selected articles — TBD.* · [More on Medium](https://medium.com/@LobsterTing)
+![R](https://img.shields.io/badge/R-386DA8?style=flat-square)
+![Python](https://img.shields.io/badge/Python-386DA8?style=flat-square)
+![SAS](https://img.shields.io/badge/SAS-386DA8?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-386DA8?style=flat-square)
+![Bash](https://img.shields.io/badge/Bash-386DA8?style=flat-square)
+![Java](https://img.shields.io/badge/Java-386DA8?style=flat-square)
+![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-386DA8?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-386DA8?style=flat-square)
+![HTML/CSS](https://img.shields.io/badge/HTML%2FCSS-386DA8?style=flat-square)
+![CUDA](https://img.shields.io/badge/CUDA-386DA8?style=flat-square)
+![PyTorch](https://img.shields.io/badge/PyTorch-386DA8?style=flat-square)
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-386DA8?style=flat-square)
