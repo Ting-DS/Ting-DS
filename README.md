@@ -86,7 +86,7 @@ Boston, MA · First-author Poster Presentation
 <strong>Annual Meeting of the International Society of Exposure Science and Environmental Epidemiology</strong><br>
 Atlanta, GA · Workshop 
 <ul>
-<li>Bayesian spatiotemporal modeling for environmental data</li>
+<li>Bayesian modeling for spatiotemporal data</li>
 <li>Bayesian inference, hierarchical modeling, spatial dependence, uncertainty quantification</li>
 <li>Statistical computing with R and NIMBLE</li>
 </ul>
