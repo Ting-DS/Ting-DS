@@ -151,10 +151,47 @@ UNC Chapel Hill · Eshelman School of Pharmacy · Research Exchange
 
 ## Selected Projects & Blogs
 
-<table>
-<tr><td width="50%" valign="top"><strong>Statistics &amp; Causal Inference</strong><br><sub>Selected repositories — TBD</sub></td><td width="50%" valign="top"><strong>AI &amp; Machine Learning</strong><br><sub>Selected repositories — TBD</sub></td></tr>
-<tr><td width="500" valign="top"><strong>Biomedical Data Science</strong><br><sub>Selected repositories — TBD</sub></td><td width="500" valign="top"><strong>Data Engineering</strong><br><sub>Selected repositories — TBD</sub></td></tr>
-</table>
+## Selected Projects & Blogs
+
+- Bayesian Hierarchical Modeling and MCMC Inference for Multicenter Clinical Trials and Disease Rate Estimation — [Code](https://github.com/Ting-DS/Bayesian-Analysis-Biostatistics)
+
+- Causal Inference for Patient-Centered Outcomes Research: Propensity Scores, G-Formula and Marginal Structural Models — [Blog](https://medium.com/@LobsterTing/causal-inference-for-patient-centered-outcomes-research-using-observational-data-29d1a8489fc5)
+
+- Causal Inference in Observational Studies Using Regression, Instrumental Variables and Difference-in-Differences — [Blog](https://medium.com/@LobsterTing/observational-study-using-causal-inference-regression-iv-did-e38ac83f592e)
+
+- Causal Inference and Multiple Hypothesis Testing — [Code](https://github.com/Ting-DS/Causal-Inference-and-Multiple-Hypothesis-Testing)
+
+- Transformer-Based Multivariate Time-Series Forecasting with Quantile Regression and Uncertainty Estimation — [Code](https://github.com/Ting-DS/DL-Transformer-Time-Series)
+
+- EHR-Based Clinical Trial Patient Selection via Probabilistic Deep Learning and Algorithmic Fairness Assessment — [Code](https://github.com/Ting-DS/EHR-Patient-Selection-for-Clinical-Trials)
+
+- Alzheimer's Disease Progression Assessment via U-Net-Based Hippocampal Segmentation of 3D Brain MRI — [Code](https://github.com/Ting-DS/Alzheimer-Progression-3D-Hippocampal-Volume-Segmentation)
+
+- Pneumonia Detection from Chest X-rays Using Attention-Based Convolutional Neural Networks — [Code](https://github.com/Ting-DS/Pneumonia_Detection_from-Chest-XRays)
+
+- Electronic Health Records: Clinical Data Structure, Security and Privacy — [Blog](https://medium.com/@LobsterTing/medical-ehr-data-introduction-a14be57bbf91)
+
+- Causal Inference with Linear Regression: Model Assumptions and Statistical Foundations — [Blog](https://medium.com/@LobsterTing/causal-inference-with-linear-regression-9361c59f8998)
+
+- Randomized Experimental Design, Outcome Metrics and Statistical Evaluation in A/B Testing — [Blog](https://medium.com/@LobsterTing/experimental-study-in-tech-a-b-testing-structure-fbc741cd2cdf)
+
+- Statistical Learning and Predictive Modeling with Regularized Regression and Gradient Boosting — [Blog](https://medium.com/@LobsterTing/ml-is-more-than-a-model-introduction-regression-e5c1ea341235)
+
+- Experimental Data Analysis and Personalized Intervention Targeting through A/B Testing — [Code](https://github.com/Ting-DS/Starbucks-Promotion-Strategies-Optimization) | [Blog](https://medium.com/@LobsterTing/optimize-a-promotion-strategy-by-a-b-testing-and-audience-targeting-17b7ec49c55b)
+
+- Transformer-Based Natural Language Processing and Sentiment Classification with BERT — [Code](https://github.com/Ting-DS/NLP-Bert-Sentiment-Classification)
+
+- Natural Language Processing and Multi-Label Classification of Disaster Response Messages — [Code](https://github.com/Ting-DS/Disaster_Response_Classification_Pipeline)
+
+- Human Balance and Sensor Data Integration Using Distributed Lakehouse Architecture — [Code](https://github.com/Ting-DS/Data-Lakehouse-Spark-AWS)
+
+- Large-Scale Behavioral Data Modeling and Churn Prediction with Apache Spark and AWS — [Code](https://github.com/Ting-DS/ML-Spark-AWS) | [Blog](https://medium.com/@LobsterTing/spark-ml-with-aws-emr-acdfab30ef01)
+
+- Automated ETL Pipelines, Workflow Orchestration and Data Quality Monitoring — [Code](https://github.com/Ting-DS/Airflow-Data-Pipeline-AWS)
+
+- Personalized Recommendation Systems Using User–Item Interaction Data — [Code](https://github.com/Ting-DS/Recommendation_IBM)
+
+- Educational Attainment and Career Outcomes in Data Science: Multi-Year Survey Data Analysis — [Code](https://github.com/Ting-DS/stackoverflow_survey_analysis) | [Blog](https://medium.com/@LobsterTing/revealing-data-science-careers-is-a-phd-a-necessity-487ac40ceac6)
 
 ## Programming Stack
 
