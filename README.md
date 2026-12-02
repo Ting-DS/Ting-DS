@@ -149,17 +149,19 @@ UNC Chapel Hill · Eshelman School of Pharmacy · Research Exchange
 </tr>
 </table>
 
-## Selected Projects & Blogs
+## Projects & Blogs
 
 <table>
 <tr>
 <th width="850" align="left">Title</th>
 <th width="100" align="center">Link</th>
 </tr>
+  
 <tr>
 <td>Bayesian Hierarchical Modeling and MCMC Inference for Multicenter Clinical Trials and Disease Rate Estimation</td>
 <td align="center"><a href="https://github.com/Ting-DS/Bayesian-Analysis-Biostatistics">Code</a></td>
 </tr>
+
 <tr>
 <td>Causal Inference for Patient-Centered Outcomes Research: Propensity Scores, G-Formula and Marginal Structural Models</td>
 <td align="center"><a href="https://medium.com/@LobsterTing/causal-inference-for-patient-centered-outcomes-research-using-observational-data-29d1a8489fc5">Blog</a></td>
@@ -168,10 +170,7 @@ UNC Chapel Hill · Eshelman School of Pharmacy · Research Exchange
 <td>Causal Inference in Observational Studies Using Regression, Instrumental Variables and Difference-in-Differences</td>
 <td align="center"><a href="https://medium.com/@LobsterTing/observational-study-using-causal-inference-regression-iv-did-e38ac83f592e">Blog</a></td>
 </tr>
-<tr>
-<td>Causal Inference and Multiple Hypothesis Testing</td>
-<td align="center"><a href="https://github.com/Ting-DS/Causal-Inference-and-Multiple-Hypothesis-Testing">Code</a></td>
-</tr>
+
 <tr>
 <td>Transformer-Based Multivariate Time-Series Forecasting with Quantile Regression and Uncertainty Estimation</td>
 <td align="center"><a href="https://github.com/Ting-DS/DL-Transformer-Time-Series">Code</a></td>
@@ -207,10 +206,6 @@ UNC Chapel Hill · Eshelman School of Pharmacy · Research Exchange
 <tr>
 <td>Experimental Data Analysis and Personalized Intervention Targeting through A/B Testing</td>
 <td align="center"><a href="https://github.com/Ting-DS/Starbucks-Promotion-Strategies-Optimization">Code</a> | <a href="https://medium.com/@LobsterTing/optimize-a-promotion-strategy-by-a-b-testing-and-audience-targeting-17b7ec49c55b">Blog</a></td>
-</tr>
-<tr>
-<td>Transformer-Based Natural Language Processing and Sentiment Classification with BERT</td>
-<td align="center"><a href="https://github.com/Ting-DS/NLP-Bert-Sentiment-Classification">Code</a></td>
 </tr>
 <tr>
 <td>Natural Language Processing and Multi-Label Classification of Disaster Response Messages</td>
