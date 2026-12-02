@@ -155,7 +155,7 @@ UNC Chapel Hill · Eshelman School of Pharmacy · Research Exchange
 
 <table>
 <tr>
-<th width="500" align="left">Title</th>
+<th width="850" align="left">Title</th>
 <th width="100" align="center">Link</th>
 </tr>
 <tr>
