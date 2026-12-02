@@ -116,7 +116,7 @@ New York, NY · Organizer
 <ul>
 <li>Research Analyst at the Scientific Data Coordinating Center (DCC)</li>
 <li>Research infrastructure and global multicenter prospective cohort for biomarker discovery and risk prediction for pancreatic cancer</li>
-<li>Longitudinal and multimodal clinical data integration, automated ETL pipelines, and data quality monitoring</li>
+<li>Longitudinal and multimodal biomedical data integration, automated ETL pipelines, and data quality monitoring</li>
 </ul>
 </td>
 </tr>
