@@ -20,50 +20,60 @@ I'm a computational statistician at Penn Medicine with an interdisciplinary back
 - B.S. in Pharmaceutical Sciences, China Pharmaceutical University, 2021
 ## Academic Journey
 
+## Academic Journey
+
 <table>
 <tr>
-<td width="100" align="center" valign="top"><img src="assets/year-2026-10.svg" width="90" alt="2026/10"></td>
-<td width="235" valign="top"><!-- Photo: asn-2026 --><img src="assets/photo-placeholder.svg" width="220" alt="ASN Kidney Week"><br><sub>Representative photo — TBD</sub></td>
+<td width="100" align="center" valign="top"><img src="assets/year-2026-10.svg" width="90"></td>
+<td width="235" valign="top"><img src="assets/2026-10-asn.jpg" width="220"></td>
 <td width="500" valign="top"><strong>ASN Kidney Week</strong><br>Poster Presentation</td>
 </tr>
+
 <tr>
-<td width="100" align="center" valign="top"><img src="assets/year-2026-09.svg" width="90" alt="2026/09"></td>
-<td width="235" valign="top"><!-- Photo: tts-2026 --><img src="assets/2026-tts-sydney.jpg" width="220" alt="TTS"><br><sub>TTS 2026 · Sydney · <a href="https://youtu.be/yn7acgoAacs">Watch Presentation</a></sub></td>
+<td width="100" align="center" valign="top"><img src="assets/year-2026-09.svg" width="90"></td>
+<td width="235" valign="top"><img src="assets/2026-tts-sydney.jpg" width="220"><br><sub>Sydney · <a href="https://youtu.be/yn7acgoAacs">Watch Presentation</a></sub></td>
 <td width="500" valign="top"><strong>TTS</strong><br>Oral Presentation</td>
 </tr>
+
 <tr>
-<td width="100" align="center" valign="top"><img src="assets/year-2026-06.svg" width="90" alt="2026/06"></td>
-<td width="235" valign="top"><!-- Photo: ser-2026 --><img src="assets/photo-placeholder.svg" width="220" alt="SER"><br><sub>Representative photo — TBD</sub></td>
+<td width="100" align="center" valign="top"><img src="assets/year-2026-06.svg" width="90"></td>
+<td width="235" valign="top"><img src="assets/2026-06-ser.JPG" width="220"></td>
 <td width="500" valign="top"><strong>SER</strong><br>Poster Presentation</td>
 </tr>
+
 <tr>
-<td width="100" align="center" valign="top"><img src="assets/year-2026-06.svg" width="90" alt="2026/06"></td>
-<td width="235" valign="top"><!-- Photo: atc-2026 --><img src="assets/photo-placeholder.svg" width="220" alt="ATC"><br><sub>Representative photo — TBD</sub></td>
+<td width="100" align="center" valign="top"><img src="assets/year-2026-06.svg" width="90"></td>
+<td width="235" valign="top"><img src="assets/2026-06-atc.jpg" width="220"></td>
 <td width="500" valign="top"><strong>ATC</strong><br>Poster Presentation</td>
 </tr>
+
 <tr>
-<td width="100" align="center" valign="top"><img src="assets/year-2025-08.svg" width="90" alt="2025/08"></td>
-<td width="235" valign="top"><!-- Photo: isee-2025 --><img src="assets/photo-placeholder.svg" width="220" alt="ISEE"><br><sub>Representative photo — TBD</sub></td>
+<td width="100" align="center" valign="top"><img src="assets/year-2025-08.svg" width="90"></td>
+<td width="235" valign="top"><img src="assets/2025-08-isee.JPG" width="220"></td>
 <td width="500" valign="top"><strong>ISEE</strong><br>Poster Presentation</td>
 </tr>
+
 <tr>
-<td width="100" align="center" valign="top"><img src="assets/year-2024-10.svg" width="90" alt="2024/10"></td>
-<td width="235" valign="top"><!-- Photo: asn-2024 --><img src="assets/photo-placeholder.svg" width="220" alt="ASN Kidney Week"><br><sub>Representative photo — TBD</sub></td>
+<td width="100" align="center" valign="top"><img src="assets/year-2024-10.svg" width="90"></td>
+<td width="235" valign="top"><img src="assets/2024-10-asn.JPG" width="220"></td>
 <td width="500" valign="top"><strong>ASN Kidney Week</strong><br>Poster Presentation</td>
 </tr>
+
 <tr>
-<td width="100" align="center" valign="top"><img src="assets/year-2023-12.svg" width="90" alt="2023/12"></td>
-<td width="235" valign="top"><!-- Photo: precede-2023 --><img src="assets/photo-placeholder.svg" width="220" alt="PRECEDE Annual Meeting"><br><sub>Representative photo — TBD</sub></td>
+<td width="100" align="center" valign="top"><img src="assets/year-2023-12.svg" width="90"></td>
+<td width="235" valign="top"><img src="assets/2023-12-precede.JPG" width="220"></td>
 <td width="500" valign="top"><strong>PRECEDE Annual Meeting</strong></td>
 </tr>
+
 <tr>
-<td width="100" align="center" valign="top"><img src="assets/year-2023-10.svg" width="90" alt="2023/10"></td>
-<td width="235" valign="top"><!-- Photo: dopps-2023 --><img src="assets/photo-placeholder.svg" width="220" alt="DOPPS Annual Meeting"><br><sub>Representative photo — TBD</sub></td>
+<td width="100" align="center" valign="top"><img src="assets/year-2023-10.svg" width="90"></td>
+<td width="235" valign="top"><img src="assets/2023-10-dopps.jpg" width="220"></td>
 <td width="500" valign="top"><strong>DOPPS Annual Meeting</strong></td>
 </tr>
+
 <tr>
-<td width="100" align="center" valign="top"><img src="assets/year-2019-07.svg" width="90" alt="2019/07"></td>
-<td width="235" valign="top"><!-- Photo: unc-2019 --><img src="assets/photo-placeholder.svg" width="220" alt="UNC Chapel Hill"><br><sub>Representative photo — TBD</sub></td>
+<td width="100" align="center" valign="top"><img src="assets/year-2019-07.svg" width="90"></td>
+<td width="235" valign="top"><img src="assets/2019-07-unc.JPG" width="220"></td>
 <td width="500" valign="top"><strong>UNC Chapel Hill</strong><br>Research Exchange</td>
 </tr>
 </table>
