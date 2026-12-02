@@ -42,7 +42,7 @@ Denver, CO · First-author Poster Presentation
 <td width="235" valign="top"><img src="assets/2026-tts-sydney.jpg" width="220"><br>
 <td width="500" valign="top">
 <strong>31st International Congress of The Transplantation Society (TTS)</strong><br>
-Sydney, Australia · First-author Oral Presentation · <a href="https://youtu.be/yn7acgoAacs">Watch Presentation Video</a>
+Sydney, Australia · First-author Oral Presentation · <a href="https://youtu.be/yn7acgoAacs">Watch Video</a>
 <ul>
 <li>Acute air pollution exposure and hospital readmission after kidney transplantation</li>
 <li>Time-stratified case-crossover design, distributed lag nonlinear models, conditional logistic regression</li>
