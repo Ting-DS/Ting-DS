@@ -150,7 +150,7 @@ UNC Chapel Hill · Eshelman School of Pharmacy · Research Exchange
 </tr>
 </table>
 
-## Selected Projects and Blogs
+## Selected Projects & Blogs
 
 <table>
 <tr><td width="50%" valign="top"><strong>Statistics &amp; Causal Inference</strong><br><sub>Selected repositories — TBD</sub></td><td width="50%" valign="top"><strong>AI &amp; Machine Learning</strong><br><sub>Selected repositories — TBD</sub></td></tr>
