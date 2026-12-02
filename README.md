@@ -151,8 +151,6 @@ UNC Chapel Hill · Eshelman School of Pharmacy · Research Exchange
 
 ## Selected Projects & Blogs
 
-## Selected Projects & Blogs
-
 <table>
 <tr>
 <th width="850" align="left">Title</th>
