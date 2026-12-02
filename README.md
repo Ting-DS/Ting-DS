@@ -140,7 +140,7 @@ Philadelphia, PA · Organizer
 <td width="235" valign="top"><img src="assets/2019-07-unc.JPG" width="220"></td>
 <td width="500" valign="top">
 <strong>Innovations &amp; Transformations in Pharmaceutical Sciences (ITPS)</strong><br>
-UNC Chapel Hill · Eshelman School of Pharmacy · International Research Exchange
+UNC Chapel Hill · Eshelman School of Pharmacy · Research Exchange
 <ul>
 <li>Interdisciplinary research in pharmaceutical and biomedical sciences</li>
 <li>Introduction to biostatistics and biomedical data science</li>
