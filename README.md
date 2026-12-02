@@ -68,7 +68,15 @@ Phoenix, AZ · First-author Poster Presentation
 <tr>
 <td width="100" align="center" valign="top"><img src="assets/year-2026-06.svg" width="90"></td>
 <td width="235" valign="top"><img src="assets/2026-06-atc.jpg" width="220"></td>
-<td width="500" valign="top"><strong>ATC</strong><br>Poster Presentation</td>
+<td width="500" valign="top">
+<strong>American Transplant Congress (ATC)</strong><br>
+Boston, MA · First-author Poster Presentation
+<ul>
+<li>Center-level variation in infection risk and post-infection outcomes among kidney transplant recipients</li>
+<li>Hierarchical mixed-effects modeling, between-center heterogeneity, bootstrap inference</li>
+<li>USRDS, Medicare claims, multicenter transplant data</li>
+</ul>
+</td>
 </tr>
 
 <tr>
