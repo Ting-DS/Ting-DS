@@ -22,44 +22,49 @@ I'm a computational statistician at Penn Medicine with an interdisciplinary back
 
 <table>
 <tr>
-<td width="100" align="center" valign="top"><img src="assets/year-2026.svg" width="90" alt="2026"></td>
-<td width="235" valign="top"><img src="assets/2026-tts-sydney.jpg" width="220" alt="TTS 2026 · Sydney"><br><sub>TTS 2026 · Sydney · <a href="https://youtu.be/yn7acgoAacs">Watch Presentation</a></sub></td>
-<td width="500" valign="top"><sub>RESEARCH · EDUCATION · CAREER</sub><br><strong>Annual highlights — 2026</strong><ul><li>Major academic or professional milestone</li><li>Research, publication, or project achievement</li><li>Additional milestone — TBD</li></ul></td>
+<td width="100" align="center" valign="top"><img src="assets/year-2026-10.svg" width="90" alt="2026/10"></td>
+<td width="235" valign="top"><!-- Photo: asn-2026 --><img src="assets/photo-placeholder.svg" width="220" alt="ASN Kidney Week"><br><sub>Representative photo — TBD</sub></td>
+<td width="500" valign="top"><strong>ASN Kidney Week</strong><br>Poster Presentation</td>
 </tr>
 <tr>
-<td width="100" align="center" valign="top"><img src="assets/year-2025.svg" width="90" alt="2025"></td>
-<td width="235" valign="top"><img src="assets/photo-placeholder.svg" width="220" alt="Representative photo — TBD"><br><sub>Representative photo — TBD</sub></td>
-<td width="500" valign="top"><sub>RESEARCH · EDUCATION · CAREER</sub><br><strong>Annual highlights — 2025</strong><ul><li>Major academic or professional milestone</li><li>Research, publication, or project achievement</li><li>Additional milestone — TBD</li></ul></td>
+<td width="100" align="center" valign="top"><img src="assets/year-2026-09.svg" width="90" alt="2026/09"></td>
+<td width="235" valign="top"><!-- Photo: tts-2026 --><img src="assets/2026-tts-sydney.jpg" width="220" alt="TTS"><br><sub>TTS 2026 · Sydney · <a href="https://youtu.be/yn7acgoAacs">Watch Presentation</a></sub></td>
+<td width="500" valign="top"><strong>TTS</strong><br>Oral Presentation</td>
 </tr>
 <tr>
-<td width="100" align="center" valign="top"><img src="assets/year-2024.svg" width="90" alt="2024"></td>
-<td width="235" valign="top"><img src="assets/photo-placeholder.svg" width="220" alt="Representative photo — TBD"><br><sub>Representative photo — TBD</sub></td>
-<td width="500" valign="top"><sub>RESEARCH · EDUCATION · CAREER</sub><br><strong>Annual highlights — 2024</strong><ul><li>Major academic or professional milestone</li><li>Research, publication, or project achievement</li><li>Additional milestone — TBD</li></ul></td>
+<td width="100" align="center" valign="top"><img src="assets/year-2026-06.svg" width="90" alt="2026/06"></td>
+<td width="235" valign="top"><!-- Photo: ser-2026 --><img src="assets/photo-placeholder.svg" width="220" alt="SER"><br><sub>Representative photo — TBD</sub></td>
+<td width="500" valign="top"><strong>SER</strong><br>Poster Presentation</td>
 </tr>
 <tr>
-<td width="100" align="center" valign="top"><img src="assets/year-2023.svg" width="90" alt="2023"></td>
-<td width="235" valign="top"><img src="assets/photo-placeholder.svg" width="220" alt="Representative photo — TBD"><br><sub>Representative photo — TBD</sub></td>
-<td width="500" valign="top"><sub>RESEARCH · EDUCATION · CAREER</sub><br><strong>Annual highlights — 2023</strong><ul><li>Major academic or professional milestone</li><li>Research, publication, or project achievement</li><li>Additional milestone — TBD</li></ul></td>
+<td width="100" align="center" valign="top"><img src="assets/year-2026-06.svg" width="90" alt="2026/06"></td>
+<td width="235" valign="top"><!-- Photo: atc-2026 --><img src="assets/photo-placeholder.svg" width="220" alt="ATC"><br><sub>Representative photo — TBD</sub></td>
+<td width="500" valign="top"><strong>ATC</strong><br>Poster Presentation</td>
 </tr>
 <tr>
-<td width="100" align="center" valign="top"><img src="assets/year-2022.svg" width="90" alt="2022"></td>
-<td width="235" valign="top"><img src="assets/photo-placeholder.svg" width="220" alt="Representative photo — TBD"><br><sub>Representative photo — TBD</sub></td>
-<td width="500" valign="top"><sub>RESEARCH · EDUCATION · CAREER</sub><br><strong>Annual highlights — 2022</strong><ul><li>Major academic or professional milestone</li><li>Research, publication, or project achievement</li><li>Additional milestone — TBD</li></ul></td>
+<td width="100" align="center" valign="top"><img src="assets/year-2025-08.svg" width="90" alt="2025/08"></td>
+<td width="235" valign="top"><!-- Photo: isee-2025 --><img src="assets/photo-placeholder.svg" width="220" alt="ISEE"><br><sub>Representative photo — TBD</sub></td>
+<td width="500" valign="top"><strong>ISEE</strong><br>Poster Presentation</td>
 </tr>
 <tr>
-<td width="100" align="center" valign="top"><img src="assets/year-2021.svg" width="90" alt="2021"></td>
-<td width="235" valign="top"><img src="assets/photo-placeholder.svg" width="220" alt="Representative photo — TBD"><br><sub>Representative photo — TBD</sub></td>
-<td width="500" valign="top"><sub>RESEARCH · EDUCATION · CAREER</sub><br><strong>Annual highlights — 2021</strong><ul><li>Major academic or professional milestone</li><li>Research, publication, or project achievement</li><li>Additional milestone — TBD</li></ul></td>
+<td width="100" align="center" valign="top"><img src="assets/year-2024-10.svg" width="90" alt="2024/10"></td>
+<td width="235" valign="top"><!-- Photo: asn-2024 --><img src="assets/photo-placeholder.svg" width="220" alt="ASN Kidney Week"><br><sub>Representative photo — TBD</sub></td>
+<td width="500" valign="top"><strong>ASN Kidney Week</strong><br>Poster Presentation</td>
 </tr>
 <tr>
-<td width="100" align="center" valign="top"><img src="assets/year-2020.svg" width="90" alt="2020"></td>
-<td width="235" valign="top"><img src="assets/photo-placeholder.svg" width="220" alt="Representative photo — TBD"><br><sub>Representative photo — TBD</sub></td>
-<td width="500" valign="top"><sub>RESEARCH · EDUCATION · CAREER</sub><br><strong>Annual highlights — 2020</strong><ul><li>Major academic or professional milestone</li><li>Research, publication, or project achievement</li><li>Additional milestone — TBD</li></ul></td>
+<td width="100" align="center" valign="top"><img src="assets/year-2023-12.svg" width="90" alt="2023/12"></td>
+<td width="235" valign="top"><!-- Photo: precede-2023 --><img src="assets/photo-placeholder.svg" width="220" alt="PRECEDE Annual Meeting"><br><sub>Representative photo — TBD</sub></td>
+<td width="500" valign="top"><strong>PRECEDE Annual Meeting</strong></td>
 </tr>
 <tr>
-<td width="100" align="center" valign="top"><img src="assets/year-2019.svg" width="90" alt="2019"></td>
-<td width="235" valign="top"><img src="assets/photo-placeholder.svg" width="220" alt="Representative photo — TBD"><br><sub>Representative photo — TBD</sub></td>
-<td width="500" valign="top"><sub>RESEARCH · EDUCATION · CAREER</sub><br><strong>Annual highlights — 2019</strong><ul><li>Major academic or professional milestone</li><li>Research, publication, or project achievement</li><li>Additional milestone — TBD</li></ul></td>
+<td width="100" align="center" valign="top"><img src="assets/year-2023-10.svg" width="90" alt="2023/10"></td>
+<td width="235" valign="top"><!-- Photo: dopps-2023 --><img src="assets/photo-placeholder.svg" width="220" alt="DOPPS Annual Meeting"><br><sub>Representative photo — TBD</sub></td>
+<td width="500" valign="top"><strong>DOPPS Annual Meeting</strong></td>
+</tr>
+<tr>
+<td width="100" align="center" valign="top"><img src="assets/year-2019-07.svg" width="90" alt="2019/07"></td>
+<td width="235" valign="top"><!-- Photo: unc-2019 --><img src="assets/photo-placeholder.svg" width="220" alt="UNC Chapel Hill"><br><sub>Representative photo — TBD</sub></td>
+<td width="500" valign="top"><strong>UNC Chapel Hill</strong><br>Research Exchange</td>
 </tr>
 </table>
 
