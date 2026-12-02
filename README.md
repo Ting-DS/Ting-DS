@@ -20,7 +20,7 @@ I'm a computational statistician at Penn Medicine with an interdisciplinary back
 - M.S. in Biostatistics, New York University, 2023
 - B.S. in Pharmaceutical Sciences, China Pharmaceutical University, 2021
 
-## Major Academic Journey
+## Academic Journey
 
 <table>
 <tr>
