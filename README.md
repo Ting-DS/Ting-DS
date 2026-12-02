@@ -32,15 +32,23 @@ Denver, CO · First-author Poster Presentation
 <ul>
 <li>Heat exposure and adverse outcome in hemodialysis patients</li>
 <li>Time-stratified case-crossover design, distributed lag nonlinear models, conditional logistic regression</li>
-<li>USRDS, Medicare claims, spatiotemporal environmental data</li>
+<li>USRDS, Medicare claims, spatiotemporal meteorological data</li>
 </ul>
 </td>
 </tr>
 
 <tr>
 <td width="100" align="center" valign="top"><img src="assets/year-2026-09.svg" width="90"></td>
-<td width="235" valign="top"><img src="assets/2026-tts-sydney.jpg" width="220"><br><sub>Sydney · <a href="https://youtu.be/yn7acgoAacs">Watch Presentation</a></sub></td>
-<td width="500" valign="top"><strong>TTS</strong><br>Oral Presentation</td>
+<td width="235" valign="top"><img src="assets/2026-tts-sydney.jpg" width="220"><br>
+<td width="500" valign="top">
+<strong>31st International Congress of The Transplantation Society (TTS)</strong><br>
+Sydney, Australia · First-author Oral Presentation · <a href="https://youtu.be/yn7acgoAacs">Watch Presentation Video</a>
+<ul>
+<li>Acute air pollution exposure and hospital readmission after kidney transplantation</li>
+<li>Time-stratified case-crossover design, distributed lag nonlinear models, conditional logistic regression</li>
+<li>USRDS, Medicare claims, high-resolution spatiotemporal air pollution data</li>
+</ul>
+</td>
 </tr>
 
 <tr>
