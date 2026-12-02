@@ -151,47 +151,97 @@ UNC Chapel Hill · Eshelman School of Pharmacy · Research Exchange
 
 ## Selected Projects & Blogs
 
-## Selected Projects & Blogs
+<table>
+<tr>
+<td width="500" valign="top">
+Bayesian Hierarchical Modeling and MCMC Inference for Multicenter Clinical Trials and Disease Rate Estimation — <a href="https://github.com/Ting-DS/Bayesian-Analysis-Biostatistics">Code</a>
+</td>
+<td width="500" valign="top">
+Causal Inference for Patient-Centered Outcomes Research: Propensity Scores, G-Formula and Marginal Structural Models — <a href="https://medium.com/@LobsterTing/causal-inference-for-patient-centered-outcomes-research-using-observational-data-29d1a8489fc5">Blog</a>
+</td>
+</tr>
 
-- Bayesian Hierarchical Modeling and MCMC Inference for Multicenter Clinical Trials and Disease Rate Estimation — [Code](https://github.com/Ting-DS/Bayesian-Analysis-Biostatistics)
+<tr>
+<td width="500" valign="top">
+Causal Inference in Observational Studies Using Regression, Instrumental Variables and Difference-in-Differences — <a href="https://medium.com/@LobsterTing/observational-study-using-causal-inference-regression-iv-did-e38ac83f592e">Blog</a>
+</td>
+<td width="500" valign="top">
+Causal Inference and Multiple Hypothesis Testing — <a href="https://github.com/Ting-DS/Causal-Inference-and-Multiple-Hypothesis-Testing">Code</a>
+</td>
+</tr>
 
-- Causal Inference for Patient-Centered Outcomes Research: Propensity Scores, G-Formula and Marginal Structural Models — [Blog](https://medium.com/@LobsterTing/causal-inference-for-patient-centered-outcomes-research-using-observational-data-29d1a8489fc5)
+<tr>
+<td width="500" valign="top">
+Transformer-Based Multivariate Time-Series Forecasting with Quantile Regression and Uncertainty Estimation — <a href="https://github.com/Ting-DS/DL-Transformer-Time-Series">Code</a>
+</td>
+<td width="500" valign="top">
+EHR-Based Clinical Trial Patient Selection via Probabilistic Deep Learning and Algorithmic Fairness Assessment — <a href="https://github.com/Ting-DS/EHR-Patient-Selection-for-Clinical-Trials">Code</a>
+</td>
+</tr>
 
-- Causal Inference in Observational Studies Using Regression, Instrumental Variables and Difference-in-Differences — [Blog](https://medium.com/@LobsterTing/observational-study-using-causal-inference-regression-iv-did-e38ac83f592e)
+<tr>
+<td width="500" valign="top">
+Alzheimer's Disease Progression Assessment via U-Net-Based Hippocampal Segmentation of 3D Brain MRI — <a href="https://github.com/Ting-DS/Alzheimer-Progression-3D-Hippocampal-Volume-Segmentation">Code</a>
+</td>
+<td width="500" valign="top">
+Pneumonia Detection from Chest X-rays Using Attention-Based Convolutional Neural Networks — <a href="https://github.com/Ting-DS/Pneumonia_Detection_from-Chest-XRays">Code</a>
+</td>
+</tr>
 
-- Causal Inference and Multiple Hypothesis Testing — [Code](https://github.com/Ting-DS/Causal-Inference-and-Multiple-Hypothesis-Testing)
+<tr>
+<td width="500" valign="top">
+Electronic Health Records: Clinical Data Structure, Security and Privacy — <a href="https://medium.com/@LobsterTing/medical-ehr-data-introduction-a14be57bbf91">Blog</a>
+</td>
+<td width="500" valign="top">
+Causal Inference with Linear Regression: Model Assumptions and Statistical Foundations — <a href="https://medium.com/@LobsterTing/causal-inference-with-linear-regression-9361c59f8998">Blog</a>
+</td>
+</tr>
 
-- Transformer-Based Multivariate Time-Series Forecasting with Quantile Regression and Uncertainty Estimation — [Code](https://github.com/Ting-DS/DL-Transformer-Time-Series)
+<tr>
+<td width="500" valign="top">
+Randomized Experimental Design, Outcome Metrics and Statistical Evaluation in A/B Testing — <a href="https://medium.com/@LobsterTing/experimental-study-in-tech-a-b-testing-structure-fbc741cd2cdf">Blog</a>
+</td>
+<td width="500" valign="top">
+Statistical Learning and Predictive Modeling with Regularized Regression and Gradient Boosting — <a href="https://medium.com/@LobsterTing/ml-is-more-than-a-model-introduction-regression-e5c1ea341235">Blog</a>
+</td>
+</tr>
 
-- EHR-Based Clinical Trial Patient Selection via Probabilistic Deep Learning and Algorithmic Fairness Assessment — [Code](https://github.com/Ting-DS/EHR-Patient-Selection-for-Clinical-Trials)
+<tr>
+<td width="500" valign="top">
+Experimental Data Analysis and Personalized Intervention Targeting through A/B Testing — <a href="https://github.com/Ting-DS/Starbucks-Promotion-Strategies-Optimization">Code</a> | <a href="https://medium.com/@LobsterTing/optimize-a-promotion-strategy-by-a-b-testing-and-audience-targeting-17b7ec49c55b">Blog</a>
+</td>
+<td width="500" valign="top">
+Transformer-Based Natural Language Processing and Sentiment Classification with BERT — <a href="https://github.com/Ting-DS/NLP-Bert-Sentiment-Classification">Code</a>
+</td>
+</tr>
 
-- Alzheimer's Disease Progression Assessment via U-Net-Based Hippocampal Segmentation of 3D Brain MRI — [Code](https://github.com/Ting-DS/Alzheimer-Progression-3D-Hippocampal-Volume-Segmentation)
+<tr>
+<td width="500" valign="top">
+Natural Language Processing and Multi-Label Classification of Disaster Response Messages — <a href="https://github.com/Ting-DS/Disaster_Response_Classification_Pipeline">Code</a>
+</td>
+<td width="500" valign="top">
+Human Balance and Sensor Data Integration Using Distributed Lakehouse Architecture — <a href="https://github.com/Ting-DS/Data-Lakehouse-Spark-AWS">Code</a>
+</td>
+</tr>
 
-- Pneumonia Detection from Chest X-rays Using Attention-Based Convolutional Neural Networks — [Code](https://github.com/Ting-DS/Pneumonia_Detection_from-Chest-XRays)
+<tr>
+<td width="500" valign="top">
+Large-Scale Behavioral Data Modeling and Churn Prediction with Apache Spark and AWS — <a href="https://github.com/Ting-DS/ML-Spark-AWS">Code</a> | <a href="https://medium.com/@LobsterTing/spark-ml-with-aws-emr-acdfab30ef01">Blog</a>
+</td>
+<td width="500" valign="top">
+Automated ETL Pipelines, Workflow Orchestration and Data Quality Monitoring — <a href="https://github.com/Ting-DS/Airflow-Data-Pipeline-AWS">Code</a>
+</td>
+</tr>
 
-- Electronic Health Records: Clinical Data Structure, Security and Privacy — [Blog](https://medium.com/@LobsterTing/medical-ehr-data-introduction-a14be57bbf91)
-
-- Causal Inference with Linear Regression: Model Assumptions and Statistical Foundations — [Blog](https://medium.com/@LobsterTing/causal-inference-with-linear-regression-9361c59f8998)
-
-- Randomized Experimental Design, Outcome Metrics and Statistical Evaluation in A/B Testing — [Blog](https://medium.com/@LobsterTing/experimental-study-in-tech-a-b-testing-structure-fbc741cd2cdf)
-
-- Statistical Learning and Predictive Modeling with Regularized Regression and Gradient Boosting — [Blog](https://medium.com/@LobsterTing/ml-is-more-than-a-model-introduction-regression-e5c1ea341235)
-
-- Experimental Data Analysis and Personalized Intervention Targeting through A/B Testing — [Code](https://github.com/Ting-DS/Starbucks-Promotion-Strategies-Optimization) | [Blog](https://medium.com/@LobsterTing/optimize-a-promotion-strategy-by-a-b-testing-and-audience-targeting-17b7ec49c55b)
-
-- Transformer-Based Natural Language Processing and Sentiment Classification with BERT — [Code](https://github.com/Ting-DS/NLP-Bert-Sentiment-Classification)
-
-- Natural Language Processing and Multi-Label Classification of Disaster Response Messages — [Code](https://github.com/Ting-DS/Disaster_Response_Classification_Pipeline)
-
-- Human Balance and Sensor Data Integration Using Distributed Lakehouse Architecture — [Code](https://github.com/Ting-DS/Data-Lakehouse-Spark-AWS)
-
-- Large-Scale Behavioral Data Modeling and Churn Prediction with Apache Spark and AWS — [Code](https://github.com/Ting-DS/ML-Spark-AWS) | [Blog](https://medium.com/@LobsterTing/spark-ml-with-aws-emr-acdfab30ef01)
-
-- Automated ETL Pipelines, Workflow Orchestration and Data Quality Monitoring — [Code](https://github.com/Ting-DS/Airflow-Data-Pipeline-AWS)
-
-- Personalized Recommendation Systems Using User–Item Interaction Data — [Code](https://github.com/Ting-DS/Recommendation_IBM)
-
-- Educational Attainment and Career Outcomes in Data Science: Multi-Year Survey Data Analysis — [Code](https://github.com/Ting-DS/stackoverflow_survey_analysis) | [Blog](https://medium.com/@LobsterTing/revealing-data-science-careers-is-a-phd-a-necessity-487ac40ceac6)
+<tr>
+<td width="500" valign="top">
+Personalized Recommendation Systems Using User–Item Interaction Data — <a href="https://github.com/Ting-DS/Recommendation_IBM">Code</a>
+</td>
+<td width="500" valign="top">
+Educational Attainment and Career Outcomes in Data Science: Multi-Year Survey Data Analysis — <a href="https://github.com/Ting-DS/stackoverflow_survey_analysis">Code</a> | <a href="https://medium.com/@LobsterTing/revealing-data-science-careers-is-a-phd-a-necessity-487ac40ceac6">Blog</a>
+</td>
+</tr>
+</table>
 
 ## Programming Stack
 
