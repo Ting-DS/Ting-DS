@@ -46,7 +46,7 @@ Sydney, Australia · First-author Oral Presentation · <a href="https://youtu.be
 <ul>
 <li>Acute air pollution exposure and cause-specific hospital readmission after kidney transplantation</li>
 <li>Time-stratified case-crossover design, distributed lag nonlinear models, conditional logistic regression</li>
-<li>USRDS, Medicare claims, spatiotemporal air pollution data</li>
+<li>USRDS, Medicare claims, spatiotemporal USHAP data</li>
 </ul>
 </td>
 </tr>
@@ -60,7 +60,7 @@ Phoenix, AZ · First-author Poster Presentation
 <ul>
 <li>Extreme heat exposure and all-cause graft failure among kidney transplant recipients</li>
 <li>Negative binomial mixed-effects regression, survival analysis, piecewise exposure–response functions, Mundlak decomposition</li>
-<li>USRDS, longitudinal spatiotemporal environmental data</li>
+<li>USRDS, spatiotemporal PRISM data</li>
 </ul>
 </td>
 </tr>
