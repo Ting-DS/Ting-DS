@@ -28,10 +28,10 @@ I'm a computational statistician at Penn Medicine with an interdisciplinary back
 <td width="235" valign="top"><img src="assets/2026-10-asn.jpg" width="220"></td>
 <td width="500" valign="top">
 <strong>American Society of Nephrology (ASN) Kidney Week</strong><br>
-<em>Denver, CO · First-author Poster Presentation</em>
+Denver, CO · First-author Poster Presentation
 <ul>
-<li>Short-term heat exposure and acute mortality in incident hemodialysis patients</li>
-<li>Time-stratified case-crossover design, distributed lag nonlinear models</li>
+<li>Short-term heat exposure and adverse outcome in U.S. hemodialysis patients</li>
+<li>Time-stratified case-crossover design, distributed lag nonlinear models, conditional logistic regression</li>
 <li>USRDS, Medicare claims, spatiotemporal environmental data</li>
 </ul>
 </td>
