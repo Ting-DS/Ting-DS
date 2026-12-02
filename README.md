@@ -83,8 +83,8 @@ Boston, MA · First-author Poster Presentation
 <td width="100" align="center" valign="top"><img src="assets/year-2025-08.svg" width="90"></td>
 <td width="235" valign="top"><img src="assets/2025-08-isee.JPG" width="220"></td>
 <td width="500" valign="top">
-<strong>Annual Meeting of the International Society of Exposure Science and Environmental Epidemiology</strong><br>
-Atlanta, GA · Workshop 
+<strong>International Annual Conference of Exposure Science and Environmental Epidemiology</strong><br>
+Atlanta, GA · Bayesian Spatiotemporal Modeling Workshop 
 <ul>
 <li>Bayesian modeling for spatiotemporal data</li>
 <li>Bayesian inference, hierarchical modeling, spatial dependence, uncertainty quantification</li>
