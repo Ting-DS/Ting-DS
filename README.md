@@ -150,14 +150,6 @@ UNC Chapel Hill · Eshelman School of Pharmacy · Research Exchange
 </tr>
 </table>
 
-## Selected Research & Publications
-
-| Research / Publication | Focus | Links |
-| :--- | :--- | :--- |
-| Selected study 01 | Brief methodological contribution | Paper · Code |
-| Selected study 02 | Brief methodological contribution | Paper · Code |
-| Selected study 03 | Brief methodological contribution | Paper · Code |
-
 ## Selected GitHub Projects
 
 <table>
