@@ -110,7 +110,15 @@ San Diego, CA · Second-author Poster Presentation
 <tr>
 <td width="100" align="center" valign="top"><img src="assets/year-2023-12.svg" width="90"></td>
 <td width="235" valign="top"><img src="assets/2023-12-precede.JPG" width="220"></td>
-<td width="500" valign="top"><strong>PRECEDE Annual Meeting</strong></td>
+<td width="500" valign="top">
+<strong>Pancreatic Cancer Early Detection (PRECEDE) Consortium Annual Meeting &amp; AI Summit</strong><br>
+New York, NY · Organizer
+<ul>
+<li>Research Analyst at the Scientific Data Coordinating Center (DCC)</li>
+<li>Research infrastructure and global multicenter prospective cohort for biomarker discovery and risk prediction for pancreatic cancer</li>
+<li>Longitudinal and multimodal clinical data integration, automated ETL pipelines, and data quality monitoring</li>
+</ul>
+</td>
 </tr>
 
 <tr>
