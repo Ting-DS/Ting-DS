@@ -54,7 +54,16 @@ Sydney, Australia · First-author Oral Presentation · <a href="https://youtu.be
 <tr>
 <td width="100" align="center" valign="top"><img src="assets/year-2026-06.svg" width="90"></td>
 <td width="235" valign="top"><img src="assets/2026-06-ser.JPG" width="220"></td>
-<td width="500" valign="top"><strong>SER</strong><br>Poster Presentation</td>
+<td width="500" valign="top">
+<strong>Society for Epidemiologic Research (SER) Annual Meeting</strong><br>
+Phoenix, AZ · First-author Poster Presentation
+<ul>
+<li>Extreme heat exposure and all-cause graft failure among kidney transplant recipients</li>
+<li>Negative binomial mixed-effects regression, survival analysis, piecewise exposure–
+response functions, Mundlak decomposition</li>
+<li>USRDS, longitudinal spatiotemporal environmental data</li>
+</ul>
+</td>
 </tr>
 
 <tr>
