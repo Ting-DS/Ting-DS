@@ -96,7 +96,15 @@ Atlanta, GA · Bayesian Spatiotemporal Modeling Workshop
 <tr>
 <td width="100" align="center" valign="top"><img src="assets/year-2024-10.svg" width="90"></td>
 <td width="235" valign="top"><img src="assets/2024-10-asn.JPG" width="220"></td>
-<td width="500" valign="top"><strong>ASN Kidney Week</strong><br>Poster Presentation</td>
+<td width="500" valign="top">
+<strong>American Society of Nephrology (ASN) Kidney Week</strong><br>
+San Diego, CA · Second-author Poster Presentation
+<ul>
+<li>Gabapentin utilization and dose–response associations with adverse events in hemodialysis patients</li>
+<li>Andersen–Gill recurrent-event survival models, time-varying exposures, effect modification</li>
+<li>USRDS, Medicare claims</li>
+</ul>
+</td>
 </tr>
 
 <tr>
