@@ -163,6 +163,11 @@ UNC Chapel Hill · Eshelman School of Pharmacy · Research Exchange
 </tr>
 
 <tr>
+<td>Tesla Manufacturing Quality Assessment Using ANOVA and Linear Regression</td>
+<td align="center"><a href="https://github.com/Ting-DS/Tesla-Manufacturing-Data-Quality-Analysis">Code</a></td>
+</tr>
+
+<tr>
 <td>Causal Inference for Patient-Centered Outcomes Research: Propensity Scores, G-Formula and Marginal Structural Models</td>
 <td align="center"><a href="https://medium.com/@LobsterTing/causal-inference-for-patient-centered-outcomes-research-using-observational-data-29d1a8489fc5">Blog</a></td>
 </tr>
